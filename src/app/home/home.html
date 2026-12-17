@@ -1,0 +1,16 @@
+<div style="max-width: 600px; padding: 24px; margin: auto; display: flex; flex-direction: column; gap: 24px">
+  <div>
+    <p>1. コンテンツとして配置する場合</p>
+    <button igxButton="contained" (click)="snackbar.open()">Delete Message</button>
+    <igx-snackbar #snackbar>Message deleted</igx-snackbar>
+  </div>
+
+  <div>
+    <p>2. show メソッドの引数に渡す場合</p>
+    <button igxButton="contained" (click)="snackbar1.open('Message deleted')">Delete Message</button>
+    <button igxButton="contained" (click)="snackbar1.open('Message deletion was not successful. Please try again')">
+      Delete Message
+    </button>
+    <igx-snackbar #snackbar1></igx-snackbar>
+  </div>
+</div>
