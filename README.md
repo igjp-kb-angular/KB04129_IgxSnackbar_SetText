@@ -1,27 +1,25 @@
-# IgxSnackbar10
+# IgxSnackbarの表示テキストの設定方法について
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 10.1.0.
+IgxSnackbar に表示するテキストを、コンテンツとして配置する方法と、`open` メソッドの引数で渡す方法を示すサンプルです。
+バージョン 10.1.0 で `message` プロパティが廃止されたため、表示するテキストは `<igx-snackbar>` の中身に書くか、メソッドの引数で指定します。
+このサンプルでは、2 つの方法をそれぞれボタンで試せます。なお、最新版では、スナックバーを表示するメソッドの名前が `show` から `open` に変わっています。
 
-## Development server
+詳しい解説は、KB 記事「[IgxSnackbarの表示テキストの設定方法について](https://kb.jp.infragistics.com/?p=4129)」を参照してください。
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The app will automatically reload if you change any of the source files.
+## ポイント
 
-## Code scaffolding
+- [src/app/home/home.html](src/app/home/home.html): `<igx-snackbar>` の中にテキストを書く例と、`open('...')` の引数でテキストを渡す例を配置しています。
+- [src/app/home/home.ts](src/app/home/home.ts): `IgxSnackbarComponent` と `IgxButtonDirective` を import しています。
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+## 実行方法
 
-## Build
+Node.js と npm が必要です。以下のコマンドで実行できます。
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory. Use the `--prod` flag for a production build.
+```powershell
+npm ci
+npm run dev
+```
 
-## Running unit tests
+## ライセンス
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
-
-## Running end-to-end tests
-
-Run `ng e2e` to execute the end-to-end tests via [Protractor](http://www.protractortest.org/).
-
-## Further help
-
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI README](https://github.com/angular/angular-cli/blob/master/README.md).
+このリポジトリは Unlicense で公開されています。詳細は [LICENSE](LICENSE) を参照してください。
