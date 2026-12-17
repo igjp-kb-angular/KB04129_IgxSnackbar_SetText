@@ -1,0 +1,14 @@
+1.コンテンツとして配置する場合<br>
+<button igxButton="raised" (click)="snackbar.show()">Delete Message</button>
+<div>
+  <igx-snackbar #snackbar>Message deleted</igx-snackbar>
+</div>
+
+<br>
+
+2.showメソッドの引数に渡す場合<br>
+<button igxButton="raised" (click)="snackbar1.show('Message deleted')">Delete Message</button>
+<button igxButton="raised" (click)="snackbar1.show('Message deletion was not successful. Please try again')">Delete Message</button>
+<div>
+  <igx-snackbar #snackbar1></igx-snackbar>
+</div>
